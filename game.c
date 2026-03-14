@@ -33,8 +33,6 @@ int main(){
     vec2 ball = {screen_height / 2,screen_width / 2};
     vec2 ball_direction = {1,1};
     
-    
-    
     score scoreScore = {0,0};
 
     int set_CPUPaddle__Timer = 10;
